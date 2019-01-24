@@ -1,7 +1,5 @@
 # Tech Principles
 
-> We aim to make this open source, so it will be highly visible to the way that ThoughtWorks work.
-
 * We do Pair Programming and rotate pairs regularly. If we are an odd number of Devs we triple or one person will act as BA for upcoming stories.
 * Use SIMPLE and SENSIBLE language to make it easier later for open-source contributors
 * We do Test Driven Development.

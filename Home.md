@@ -4,7 +4,7 @@
 * Seeing old information, please delete or change it
 
 ## Development
-* Circle CI is used for continuous integration. It runs unit tests, integrations tests and will (as of 31/01/18) deploy to an AWS demo environment.
+* Circle CI is used for continuous integration. It runs unit tests, integrations tests and in the future will (as of 31/01/18) deploy to an AWS demo environment.
 
 ## Demo environment
 * An AWS docker machine is used to host the demo environment

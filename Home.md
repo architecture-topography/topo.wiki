@@ -4,10 +4,10 @@
 * Seeing old information, please delete or change it
 
 ## Development
-* Circle CI is used for continues integration
+* Circle CI is used for continuous integration. It runs unit tests, integrations tests and will (as of 31/01/18) deploy to an AWS demo environment.
 
 ## Demo environment
-* AWS is used to host the demo environment
+* An AWS docker machine is used to host the demo environment
 
 ## Table of contents of 
 1. [Story Wall](https://github.com/orgs/architecture-topography/projects/1)

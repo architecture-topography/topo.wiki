@@ -29,6 +29,14 @@
 
 
 # Coding
+
+## Setting up database
+* To setup your test database with stub data; run ```yarn docker-local up``` navigate to http://localhost:7474/browser/ and login with the default user with ```test``` as the password.
+
+* There is a Neo4j command prompt at the top of the page and the scripts to run can be found in the seedDb.txt file inside the db folder of the repository. The scripts are labelled.
+
+
+
 ## Current good to knows
 * We want to write typescript files (the js files need to be converted, please no more js files)
 * All files should have a header about the licence (if missing please add)

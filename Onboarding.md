@@ -19,7 +19,7 @@
 
 **UNLIKE:** 
 
-Hand drawn whiteboard diagrams, network diagrams, or  a (CMDB) configuration management DB's
+* Hand drawn whiteboard diagrams, network diagrams, or  a (CMDB) configuration management DB's
 
 **IS NOT:**
 * A live observability tool.

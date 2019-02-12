@@ -17,7 +17,9 @@
 1. a rumour mill; an automated aggregator that can combine together multiple overlapping sources of data to build a trustworthy repository of system information. These might include traditional CMDBs, service registries, even source repositories and monitoring tools. 
 2. a visualisation tool that allows users to interactively navigate the system information and answer questions.
 
-**UNLIKE:** Hand drawn whiteboard diagrams, network diagrams, or  a (CMDB) configuration management DB's
+**UNLIKE:** 
+
+Hand drawn whiteboard diagrams, network diagrams, or  a (CMDB) configuration management DB's
 
 **IS NOT:**
 * A live observability tool.
